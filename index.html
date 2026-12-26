@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POLEMARCHI — Početna | Paraćin (Demo)</title>
+  <meta name="description" content="Bogata početna stranica demo višestraničnog sajta za Polemarchi Cafe Bar & Restaurant u Paraćinu." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,600&family=Space+Grotesk:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="logo">POLEMARCHI<span>·XXIV</span></a>
+
+    <div class="topbar-actions">
+      <button type="button" class="lang-btn" id="langToggle" aria-label="Switch language">EN</button>
+      <span class="demo-chip" data-i18n="demo_chip">DEMO · NO BACKEND</span>
+      <button class="burger" id="burger" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+
+    <nav class="topnav" id="topnav" aria-label="Main navigation">
+      <a href="index.html" class="active" data-page="home" data-i18n="nav_home">I · Početna</a>
+      <a href="o-nama.html" data-page="about" data-i18n="nav_about">II · O nama</a>
+      <a href="meni.html" data-page="menu" data-i18n="nav_menu">III · Meni</a>
+      <a href="galerija.html" data-page="gallery" data-i18n="nav_gallery">IV · Galerija</a>
+      <a href="kontakt.html" data-page="contact" data-i18n="nav_contact">V · Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero home-page">
+      <div class="meander-band" aria-hidden="true"></div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="hero-meta-row">
+            <span class="glass-pill" data-i18n="hero_pill">Vojvode Mišića 46/1 · Agora Paraćin</span>
+            <div class="mode-switch" role="group" aria-label="Time of day">
+              <button type="button" class="mode-btn is-active" data-mode="day" data-i18n="mode_day">Dan</button>
+              <button type="button" class="mode-btn" data-mode="night" data-i18n="mode_night">Veče</button>
+            </div>
+          </div>
+
+          <h1 class="display-type" id="heroTitle">
+            Kafa u podne,<br />
+            <em>vatra</em> u čaši<br />
+            uveče.
+          </h1>
+
+          <p class="lead" id="heroLead">
+            Izmišljeni demo identitet za Polemarchi: jutarnji espreso na travertinu, kratak mediteranski potpis, kameni prag i večernji simpozijum u srcu Paraćina.
+          </p>
+
+          <div class="cta-row">
+            <a href="meni.html" class="clay-btn clay-bronze" data-page="menu" data-i18n="cta_menu">Otvori meni</a>
+            <a href="kontakt.html" class="clay-btn clay-gold" data-page="contact" data-i18n="cta_reserve">Rezerviši sto (demo)</a>
+          </div>
+
+          <div class="hero-highlights">
+            <article class="mini-glass">
+              <small data-i18n="hl1_kicker">Demo potpis</small>
+              <strong id="heroSpecial">Cortado &amp; Smokva</strong>
+              <span data-i18n="hl1_sub">Ilustrativna preporuka</span>
+            </article>
+            <article class="mini-glass">
+              <small data-i18n="hl2_kicker">Zvučna kulisa</small>
+              <strong id="heroSound">Vinyl · Mediteran</strong>
+              <span data-i18n="hl2_sub">Bez glasnog bita do 21h</span>
+            </article>
+            <article class="mini-glass">
+              <small data-i18n="hl3_kicker">Mikro-priča</small>
+              <strong data-i18n="hl3_title">Sto #VII kod stuba</strong>
+              <span data-i18n="hl3_sub">Najbolje popodnevno svetlo</span>
+            </article>
+          </div>
+        </div>
+
+        <figure class="hero-frame">
+          <img
+            id="heroImg"
+            src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=80"
+            alt="Svetli enterijer kafića i restorana (placeholder)"
+          />
+          <figcaption class="glass-caption">
+            <strong id="heroCaptionTitle">Polemarchi · Jutarnja smena</strong>
+            <span data-i18n="photo_placeholder">Placeholder fotografija</span>
+          </figcaption>
+          <div class="stamp" aria-hidden="true">PARAĆIN · DEMO · 46/1 ·</div>
+        </figure>
+      </div>
+
+      <div class="ticker" aria-label="Daily demo rhythm">
+        <div class="ticker-track" id="tickerTrack">
+          <span>08:30 Ristretto &amp; Travertin</span>
+          <span>·</span>
+          <span>12:30 Ajvar &amp; Poširano (demo)</span>
+          <span>·</span>
+          <span>17:00 Zlatni sat u atrijumu</span>
+          <span>·</span>
+          <span>20:30 Dimljeni ruzmarin</span>
+          <span>·</span>
+          <span>08:30 Ristretto &amp; Travertin</span>
+          <span>·</span>
+          <span>12:30 Ajvar &amp; Poširano (demo)</span>
+          <span>·</span>
+          <span>17:00 Zlatni sat u atrijumu</span>
+          <span>·</span>
+          <span>20:30 Dimljeni ruzmarin</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- I.A HRONIKA DANA -->
+    <section class="home-block">
+      <div class="section-head">
+        <span class="idx" data-i18n="chron_idx">I.A · HRONIKA DANA</span>
+        <h2 data-i18n="chron_title">Četiri časa na pragu.</h2>
+      </div>
+
+      <div class="chron-grid">
+        <article class="glass-card">
+          <span class="preview-tag">08:00 – 11:30</span>
+          <h3 data-i18n="ch1_t">Prva ekstrakcija</h3>
+          <p data-i18n="ch1_d">Ristretto, kremasti cortado i miris pečenog testa dok se ulica tek budi.</p>
+        </article>
+        <article class="glass-card">
+          <span class="preview-tag">12:00 – 16:30</span>
+          <h3 data-i18n="ch2_t">Podnevna agora</h3>
+          <p data-i18n="ch2_d">Brzi radni ručak, hladni tonik sa espresom i senka ispod tendi.</p>
+        </article>
+        <article class="glass-card">
+          <span class="preview-tag">17:00 – 20:30</span>
+          <h3 data-i18n="ch3_t">Zlatni aperitiv</h3>
+          <p data-i18n="ch3_d">Gorki citrus, masline, ploče na gramofonu i prvi razgovori bez žurbe.</p>
+        </article>
+        <article class="glass-card">
+          <span class="preview-tag">21:00 – 00:00</span>
+          <h3 data-i18n="ch4_t">Noćni simpozijum</h3>
+          <p data-i18n="ch4_d">Bronzani odsjaji, dimljeni kokteli i mirniji ritam za kraj večeri.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- I.B GLAVNI SPECIJALITET SA POZADINOM -->
+    <section class="specialty-banner" aria-labelledby="specialtyTitle">
+      <div class="specialty-inner glass-card specialty-glass">
+        <span class="preview-tag" data-i18n="spec_idx">I.B · GLAVNI SPECIJALITET (DEMO)</span>
+        <h2 id="specialtyTitle" data-i18n="spec_title">Jagnjeći ragu „Polemarchi“ na žaru</h2>
+        <p data-i18n="spec_desc">
+          Sporo kuvani komadi sa začinskim biljem, kapljicom dimljenog ulja i hrskavim hlebom — zamišljeni adut večernje karte u Paraćinu.
+        </p>
+        <div class="specialty-meta">
+          <span data-i18n="spec_price">Demo cena: 1.480 RSD</span>
+          <a href="meni.html" class="clay-btn clay-gold" data-page="menu" data-i18n="spec_cta">Pogledaj u meniju</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- I.C VIDEO PLACEHOLDER + REČNIK -->
+    <section class="home-block">
+      <div class="section-head">
+        <span class="idx" data-i18n="vid_idx">I.C · POKRETNI KADR (DEMO)</span>
+        <h2 data-i18n="vid_title">Atmosfera u pokretu.</h2>
+      </div>
+
+      <div class="media-split">
+        <div class="video-box glass-card">
+          <video
+            controls
+            muted
+            loop
+            playsinline
+            poster="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1000&q=80"
+          >
+            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
+          </video>
+          <p class="media-note" data-i18n="vid_note">
+            Placeholder video stream (nije originalni snimak objekta Polemarchi).
+          </p>
+        </div>
+
+        <div class="lexicon glass-card">
+          <span class="preview-tag" data-i18n="lex_tag">Rečnik koncepta</span>
+          <h3 data-i18n="lex_title">Zašto baš Polemarchi?</h3>
+          <ul class="lex-list">
+            <li><strong data-i18n="lex1_k">Polemarchos</strong> — <span data-i18n="lex1_v">antički zapovednik, ovde simbol čvrstog domaćinskog stava.</span></li>
+            <li><strong data-i18n="lex2_k">Agora</strong> — <span data-i18n="lex2_v">trg okupljanja, od prve kafe do kasnog pića.</span></li>
+            <li><strong data-i18n="lex3_k">Symposion</strong> — <span data-i18n="lex3_v">večernji ritual razgovora uz čašu.</span></li>
+          </ul>
+          <a href="o-nama.html" class="clay-btn clay-bronze" data-page="about" data-i18n="lex_cta">Saznaj više (u izradi)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- I.D BAŠTA / ATRIJUM -->
+    <section class="home-block garden-section">
+      <div class="section-head">
+        <span class="idx" data-i18n="gar_idx">I.D · BAŠTA &amp; ATRIJUM</span>
+        <h2 data-i18n="gar_title">Zeleni zaklon od gradske buke.</h2>
+      </div>
+
+      <div class="garden-grid">
+        <figure class="garden-photo">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=80"
+            alt="Topla bašta i terasa ugostiteljskog objekta (placeholder)"
+          />
+          <figcaption class="glass-caption">
+            <strong data-i18n="gar_cap">Atrijum · Demo kadar</strong>
+            <span data-i18n="photo_placeholder">Placeholder fotografija</span>
+          </figcaption>
+        </figure>
+
+        <div class="garden-cards">
+          <article class="ticket">
+            <span class="ticket-num">I</span>
+            <h3 data-i18n="gar1_t">Bilje i travertin</h3>
+            <p data-i18n="gar1_d">Ruzmarin, lovor i žalfija nadohvat ruke — miris koji prati i kuhinju i šank.</p>
+          </article>
+          <article class="ticket ticket-offset">
+            <span class="ticket-num">II</span>
+            <h3 data-i18n="gar2_t">Popodnevna hladovina</h3>
+            <p data-i18n="gar2_d">Idealno za čitanje, laptop ili dug razgovor uz hladni espresso tonic.</p>
+          </article>
+          <article class="ticket">
+            <span class="ticket-num">III</span>
+            <h3 data-i18n="gar3_t">Lampioni posle sumraka</h3>
+            <p data-i18n="gar3_d">Diskretno osvetljenje koje baštu pretvara u mirnu pozornicu za večernje piće.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span data-i18n="foot_demo">Polemarchi Demo · Nije za produkciju</span>
+    <span data-i18n="foot_disc">Sve rezervacije, cene i kontakt podaci su ilustrativni.</span>
+    <a href="#" id="igDemo" data-i18n="foot_ig">Instagram (nije pronađen — demo)</a>
+  </footer>
+
+  <div class="wip-toast" id="wipToast" role="status" aria-live="polite"></div>
+
+  <script>
+    const WIP_PAGES = new Set(['about', 'menu', 'gallery', 'contact']);
+
+    const TEXT = {
+      sr: {
+        nav_home: 'I · Početna',
+        nav_about: 'II · O nama',
+        nav_menu: 'III · Meni',
+        nav_gallery: 'IV · Galerija',
+        nav_contact: 'V · Kontakt',
+        lang_btn: 'EN',
+        demo_chip: 'DEMO · NO BACKEND',
+        hero_pill: 'Vojvode Mišića 46/1 · Agora Paraćin',
+        mode_day: 'Dan',
+        mode_night: 'Veče',
+        hero_title_day: 'Kafa u podne,<br /><em>vatra</em> u čaši<br />uveče.',
+        hero_lead_day: 'Izmišljeni demo identitet za Polemarchi: jutarnji espreso na travertinu, kratak mediteranski potpis, kameni prag i večernji simpozijum u srcu Paraćina.',
+        hero_title_night: 'Amfore i <em>senke</em>,<br />bronza u ruci,<br />noć u Paraćinu.',
+        hero_lead_night: 'Večernji režim (demo): dimljeni ruzmarin, citrusni kokteli i mirniji ritam posle 21h.',
+        cta_menu: 'Otvori meni',
+        cta_reserve: 'Rezerviši sto (demo)',
+        hl1_kicker: 'Demo potpis',
+        hl1_special_day: 'Cortado & Smokva',
+        hl1_special_night: 'Polemarchi Negroni',
+        hl1_sub: 'Ilustrativna preporuka',
+        hl2_kicker: 'Zvučna kulisa',
+        hl2_sound_day: 'Vinyl · Mediteran',
+        hl2_sound_night: 'Deep · Ambient',
+        hl2_sub: 'Bez glasnog bita do 21h',
+        hl3_kicker: 'Mikro-priča',
+        hl3_title: 'Sto #VII kod stuba',
+        hl3_sub: 'Najbolje popodnevno svetlo',
+        cap_day: 'Polemarchi · Jutarnja smena',
+        cap_night: 'Polemarchi · Večernji šank',
+        photo_placeholder: 'Placeholder fotografija',
+        ticker: ['08:30 Ristretto & Travertin', '12:30 Ajvar & Poširano (demo)', '17:00 Zlatni sat u atrijumu', '20:30 Dimljeni ruzmarin'],
+        chron_idx: 'I.A · HRONIKA DANA',
+        chron_title: 'Četiri časa na pragu.',
+        ch1_t: 'Prva ekstrakcija', ch1_d: 'Ristretto, kremasti cortado i miris pečenog testa dok se ulica tek budi.',
+        ch2_t: 'Podnevna agora', ch2_d: 'Brzi radni ručak, hladni tonik sa espresom i senka ispod tendi.',
+        ch3_t: 'Zlatni aperitiv', ch3_d: 'Gorki citrus, masline, ploče na gramofonu i prvi razgovori bez žurbe.',
+        ch4_t: 'Noćni simpozijum', ch4_d: 'Bronzani odsjaji, dimljeni kokteli i mirniji ritam za kraj večeri.',
+        spec_idx: 'I.B · GLAVNI SPECIJALITET (DEMO)',
+        spec_title: 'Jagnjeći ragu „Polemarchi“ na žaru',
+        spec_desc: 'Sporo kuvani komadi sa začinskim biljem, kapljicom dimljenog ulja i hrskavim hlebom — zamišljeni adut večernje karte u Paraćinu.',
+        spec_price: 'Demo cena: 1.480 RSD',
+        spec_cta: 'Pogledaj u meniju',
+        vid_idx: 'I.C · POKRETNI KADR (DEMO)',
+        vid_title: 'Atmosfera u pokretu.',
+        vid_note: 'Placeholder video stream (nije originalni snimak objekta Polemarchi).',
+        lex_tag: 'Rečnik koncepta',
+        lex_title: 'Zašto baš Polemarchi?',
+        lex1_k: 'Polemarchos', lex1_v: 'antički zapovednik, ovde simbol čvrstog domaćinskog stava.',
+        lex2_k: 'Agora', lex2_v: 'trg okupljanja, od prve kafe do kasnog pića.',
+        lex3_k: 'Symposion', lex3_v: 'večernji ritual razgovora uz čašu.',
+        lex_cta: 'Saznaj više (u izradi)',
+        gar_idx: 'I.D · BAŠTA & ATRIJUM',
+        gar_title: 'Zeleni zaklon od gradske buke.',
+        gar_cap: 'Atrijum · Demo kadar',
+        gar1_t: 'Bilje i travertin', gar1_d: 'Ruzmarin, lovor i žalfija nadohvat ruke — miris koji prati i kuhinju i šank.',
+        gar2_t: 'Popodnevna hladovina', gar2_d: 'Idealno za čitanje, laptop ili dug razgovor uz hladni espresso tonic.',
+        gar3_t: 'Lampioni posle sumraka', gar3_d: 'Diskretno osvetljenje koje baštu pretvara u mirnu pozornicu za večernje piće.',
+        foot_demo: 'Polemarchi Demo · Nije za produkciju',
+        foot_disc: 'Sve rezervacije, cene i kontakt podaci su ilustrativni.',
+        foot_ig: 'Instagram (nije pronađen — demo)',
+        wip_msg: (label) => `Stranica „${label}“ je još u izradi (višestranični demo).`,
+        alert_ig: 'Demo verzija — zvanični Instagram nalog nije potvrđen.'
+      },
+      en: {
+        nav_home: 'I · Home',
+        nav_about: 'II · About',
+        nav_menu: 'III · Menu',
+        nav_gallery: 'IV · Gallery',
+        nav_contact: 'V · Contact',
+        lang_btn: 'SR',
+        demo_chip: 'DEMO · NO BACKEND',
+        hero_pill: 'Vojvode Mišića 46/1 · Agora Paraćin',
+        mode_day: 'Day',
+        mode_night: 'Night',
+        hero_title_day: 'Coffee at noon,<br /><em>fire</em> in the glass<br />by night.',
+        hero_lead_day: 'Fictional demo identity for Polemarchi: morning espresso on travertine, a tight Mediterranean signature, stone threshold, and evening symposium in Paraćin.',
+        hero_title_night: 'Amphorae &amp; <em>shadows</em>,<br />bronze in hand,<br />night in Paraćin.',
+        hero_lead_night: 'Evening mode (demo): smoked rosemary, citrus pours, and a quieter pace after 9 PM.',
+        cta_menu: 'Open menu',
+        cta_reserve: 'Book a table (demo)',
+        hl1_kicker: 'Demo signature',
+        hl1_special_day: 'Cortado & Fig',
+        hl1_special_night: 'Polemarchi Negroni',
+        hl1_sub: 'Illustrative daily pick',
+        hl2_kicker: 'Soundscape',
+        hl2_sound_day: 'Vinyl · Mediterranean',
+        hl2_sound_night: 'Deep · Ambient',
+        hl2_sub: 'No loud beats before 9 PM',
+        hl3_kicker: 'Micro-note',
+        hl3_title: 'Table #VII by the column',
+        hl3_sub: 'Best afternoon light',
+        cap_day: 'Polemarchi · Morning shift',
+        cap_night: 'Polemarchi · Evening bar',
+        photo_placeholder: 'Placeholder photo',
+        ticker: ['08:30 Ristretto & Travertine', '12:30 Ajvar & Poached (demo)', '17:00 Golden hour in the atrium', '20:30 Smoked rosemary'],
+        chron_idx: 'I.A · CHRONICLE OF THE DAY',
+        chron_title: 'Four hours on the threshold.',
+        ch1_t: 'First extraction', ch1_d: 'Ristretto, creamy cortado, and warm pastry as the street wakes up.',
+        ch2_t: 'Noon agora', ch2_d: 'Quick working lunch, iced tonic espresso, and shade beneath awnings.',
+        ch3_t: 'Golden aperitivo', ch3_d: 'Bitter citrus, olives, vinyl records, and unhurried first talks.',
+        ch4_t: 'Night symposium', ch4_d: 'Bronze reflections, smoked cocktails, and a calmer close to the night.',
+        spec_idx: 'I.B · SIGNATURE SPECIALTY (DEMO)',
+        spec_title: 'Charred “Polemarchi” lamb ragù',
+        spec_desc: 'Slow-braised cuts with wild herbs, a drop of smoked oil, and crusty bread — a fictional evening highlight in Paraćin.',
+        spec_price: 'Demo price: 1.480 RSD',
+        spec_cta: 'See on menu',
+        vid_idx: 'I.C · MOTION FRAME (DEMO)',
+        vid_title: 'Atmosphere in motion.',
+        vid_note: 'Placeholder video stream (not an original recording of Polemarchi).',
+        lex_tag: 'Concept lexicon',
+        lex_title: 'Why Polemarchi?',
+        lex1_k: 'Polemarchos', lex1_v: 'ancient commander, here a nod to grounded hospitality.',
+        lex2_k: 'Agora', lex2_v: 'gathering square, from first coffee to late drink.',
+        lex3_k: 'Symposion', lex3_v: 'evening ritual of conversation over a glass.',
+        lex_cta: 'Learn more (in progress)',
+        gar_idx: 'I.D · GARDEN & ATRIUM',
+        gar_title: 'A green shelter from the street.',
+        gar_cap: 'Atrium · Demo frame',
+        gar1_t: 'Herbs & travertine', gar1_d: 'Rosemary, bay, and sage within reach — scenting both kitchen and bar.',
+        gar2_t: 'Afternoon shade', gar2_d: 'Built for reading, a laptop, or a long iced espresso tonic.',
+        gar3_t: 'Lanterns after dusk', gar3_d: 'Soft lighting turning the garden into a calm evening stage.',
+        foot_demo: 'Polemarchi Demo · Not for production',
+        foot_disc: 'All reservations, prices, and contact details are illustrative.',
+        foot_ig: 'Instagram (not found — demo)',
+        wip_msg: (label) => `The "${label}" page is still in progress (multi-page demo).`,
+        alert_ig: 'Demo version — official Instagram profile not verified.'
+      }
+    };
+
+    let lang = 'sr';
+    let mode = 'day';
+    let toastTimer = null;
+
+    const langToggle = document.getElementById('langToggle');
+    const wipToast = document.getElementById('wipToast');
+
+    function showWip(label) {
+      wipToast.textContent = TEXT[lang].wip_msg(label);
+      wipToast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => wipToast.classList.remove('show'), 3200);
+    }
+
+    function applyHome() {
+      const t = TEXT[lang];
+      document.documentElement.lang = lang;
+      langToggle.textContent = t.lang_btn;
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.dataset.i18n;
+        if (typeof t[key] === 'string') el.textContent = t[key];
+      });
+
+      const isNight = mode === 'night';
+      document.getElementById('heroTitle').innerHTML = isNight ? t.hero_title_night : t.hero_title_day;
+      document.getElementById('heroLead').textContent = isNight ? t.hero_lead_night : t.hero_lead_day;
+      document.getElementById('heroSpecial').textContent = isNight ? t.hl1_special_night : t.hl1_special_day;
+      document.getElementById('heroSound').textContent = isNight ? t.hl2_sound_night : t.hl2_sound_day;
+      document.getElementById('heroCaptionTitle').textContent = isNight ? t.cap_night : t.cap_day;
+      document.getElementById('heroImg').src = isNight
+        ? 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1000&q=80'
+        : 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=80';
+
+      const loop = [...t.ticker, ...t.ticker];
+      document.getElementById('tickerTrack').innerHTML = loop.map((item) => `<span>${item}</span><span>·</span>`).join('');
+    }
+
+    langToggle.addEventListener('click', () => {
+      lang = lang === 'sr' ? 'en' : 'sr';
+      applyHome();
+    });
+
+    document.querySelectorAll('.mode-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.mode-btn').forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        mode = btn.dataset.mode;
+        applyHome();
+      });
+    });
+
+    document.querySelectorAll('[data-page]').forEach((link) => {
+      const page = link.dataset.page;
+      if (!WIP_PAGES.has(page)) return;
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        showWip(link.textContent.trim());
+      });
+    });
+
+    const burger = document.getElementById('burger');
+    const topnav = document.getElementById('topnav');
+    burger.addEventListener('click', () => {
+      const open = topnav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', String(open));
+    });
+
+    document.getElementById('igDemo').addEventListener('click', (e) => {
+      e.preventDefault();
+      alert(TEXT[lang].alert_ig);
+    });
+
+    applyHome();
+  </script>
+</body>
+</html>
